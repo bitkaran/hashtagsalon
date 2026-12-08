@@ -1,13 +1,15 @@
 /*
-Project       : Smart Beauty Salon - Chirawa
+Project       : Hashtag Salon Pilani
 Crafted By    : Brandkari
 */
 
 :root{
-	--brand-primary: #70255E;
-	--brand-soft: #f9f4f8;
-	--brand-tint: #ead4e4;
-	--text-muted: #666666;
+	--brand-primary: #6C151E;
+	--brand-secondary: #0F3D3A;
+	--brand-cream: #F5DABF;
+	--brand-soft: #fcf6ef;
+	--brand-tint: #F5DABF;
+	--text-muted: #5f5a57;
 }
 
 /****** Table Of Content ***************
@@ -84,7 +86,7 @@ h3,
 h4,
 h5,
 h6{
-	color:#333;
+	color:var(--brand-secondary);
 	font-family: 'Poppins', sans-serif;
 }
 h1 {
@@ -1703,7 +1705,7 @@ blockquote {
 	color:#999;
 }
 .footer-top ul li a:hover{
-	color:var(--brand-primary);
+	color:var(--brand-cream);
 }
 .footer-widget .fa{
 	width:20px;

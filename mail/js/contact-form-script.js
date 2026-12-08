@@ -22,7 +22,7 @@ function reservationSubmitForm(){
 
 	var fullName = $.trim(fname + " " + lname);
 	var lines = [
-		"Hello Smart Beauty Salon, I would like to request an appointment:",
+		"Hello Hashtag Salon Pilani, I would like to request an appointment:",
 		"Name: " + fullName,
 		"Phone: " + phone,
 		"Service: " + select_service,
@@ -32,14 +32,14 @@ function reservationSubmitForm(){
 	if (address || city || zipcode) {
 		lines.push("Location: " + $.trim(address + " " + city + " " + zipcode));
 	}
-	var waUrl = "https://wa.me/918239179105?text=" + encodeURIComponent(lines.join("\n"));
+	var waUrl = "https://wa.me/917357459046?text=" + encodeURIComponent(lines.join("\n"));
 	window.open(waUrl, "_blank", "noopener");
 	reservationFormSuccess();
 }
 
 function reservationFormSuccess(){
     $("#reservation-form")[0].reset();
-    reservationSubmitMSG(true, "Redirecting to WhatsApp to confirm your appointment with Smart Beauty Salon.");
+    reservationSubmitMSG(true, "Redirecting to WhatsApp to confirm your appointment with Hashtag Salon Pilani.");
 	setTimeout(function() { $('#appointment').modal('hide'); }, 3000);
 }
 function reservationFormError(){
@@ -78,19 +78,19 @@ function submitForm(){
 
 	var fullName = $.trim(fname + " " + lname);
 	var lines = [
-		"Hello Smart Beauty Salon, enquiry from website:",
+		"Hello Hashtag Salon Pilani, enquiry from website:",
 		"Name: " + fullName,
 		"Contact: " + contact,
 		"Message: " + message
 	];
-	var waUrl = "https://wa.me/918239179105?text=" + encodeURIComponent(lines.join("\n"));
+	var waUrl = "https://wa.me/917357459046?text=" + encodeURIComponent(lines.join("\n"));
 	window.open(waUrl, "_blank", "noopener");
 	formSuccess();
 }
 
 function formSuccess(){
     $("#contactForm")[0].reset();
-    submitMSG(true, "Redirecting to WhatsApp to send your enquiry to Smart Beauty Salon.")
+    submitMSG(true, "Redirecting to WhatsApp to send your enquiry to Hashtag Salon Pilani.")
 }
 function formError(){
     $("#contactForm").removeClass().addClass('animated').one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){

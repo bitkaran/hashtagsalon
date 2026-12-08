@@ -1,5 +1,5 @@
 /*
-Project       : Smart Beauty Salon - Chirawa
+Project       : Hashtag Salon Pilani
 Crafted By    : Brandkari
 */
 
